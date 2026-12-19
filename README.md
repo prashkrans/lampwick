@@ -1,4 +1,4 @@
-# Lampwick (working name)
+# Lampwick:
 
 A private study and work tracker that runs in your browser.
 
